@@ -45,8 +45,7 @@ arvin = {
 ![Lovable](https://img.shields.io/badge/Lovable-FF5C8A?style=for-the-badge&logoColor=white)
 ![Freebuff](https://img.shields.io/badge/Freebuff-111827?style=for-the-badge&logoColor=white)
 
-I design products, direct AI tools across backend, integration, and features, then deploy the result live. AI-assisted doesn't mean hands-off — it means I ship.
-
+I design products, direct AI tools across backend, integration, and features, then deploy the result live.
 ## 🚀 Selected Work
 
 ### 🗺️ [7khat](https://playful-platypus-5d5f54.netlify.app/) — Public Transport Routing
