@@ -40,6 +40,12 @@ I design products, direct AI tools across backend, integration, and features, th
 
 Find your way across Tehran by **metro, taxi, BRT, and local bus**. Designed and deployed by orchestrating multiple AI tools: backend, full wiring, and feature design.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ardude982/7Khat/main/1.Main_Page_Dark.jpeg" alt="7khat main page" width="32%" />
+  <img src="https://raw.githubusercontent.com/ardude982/7Khat/main/onroute.jpeg" alt="7khat on route" width="32%" />
+  <img src="https://raw.githubusercontent.com/ardude982/7Khat/main/4.Preview_Dark.jpeg" alt="7khat preview" width="32%" />
+</p>
+
 ### 📚 [Hamrahdars](https://hamrahdars.gt.tc) — Student Productivity App
 
 A daily planning app for students: **study mode with ambient music**, calendar, to-do list, checklist, notes, paint, and stopwatch.
@@ -67,7 +73,15 @@ A daily planning app for students: **study mode with ambient music**, calendar, 
 </p>
 
 - **QR Profile Generator** — Custom-colored, logo-embedded QR codes with one-click PNG download. RTL-ready, Persian UI.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ardude982/-URL-to-QR-Code-generator/main/Preview-Photos/blue.png" alt="QR Profile Generator preview" width="400" />
+</p>
 - **P-K** — Bilingual (Persian/English), RTL-first download site for a social app, with light/dark themes and PWA support. I also built app features: QR profile sharing, blocking, and following.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ardude982/DownloadPageforP-K/main/pkmainpage.png" alt="P-K download page main page" width="700" />
+</p>
 - **Bunker** 🎮 — A Unity first-person shooter in progress, about bots taking over an underground world.
 
 ## 📫 Let's Connect
