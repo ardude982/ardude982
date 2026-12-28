@@ -77,11 +77,13 @@ A daily planning app for students: **study mode with ambient music**, calendar, 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ardude982/-URL-to-QR-Code-generator/main/Preview-Photos/blue.png" alt="QR Profile Generator preview" width="400" />
 </p>
+
 - **P-K** — Bilingual (Persian/English), RTL-first download site for a social app, with light/dark themes and PWA support. I also built app features: QR profile sharing, blocking, and following.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ardude982/DownloadPageforP-K/main/pkmainpage.png" alt="P-K download page main page" width="700" />
 </p>
+
 - **Bunker** 🎮 — A Unity first-person shooter in progress, about bots taking over an underground world.
 
 ## 📫 Let's Connect
