@@ -45,6 +45,10 @@ Find your way across Tehran by **metro, taxi, BRT, and local bus**. Designed and
 A daily planning app for students: **study mode with ambient music**, calendar, to-do list, checklist, notes, paint, and stopwatch.
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/ardude982/HamrahDars/main/hamrahdars.jpg" alt="Hamrahdars main page" width="700" />
+</p>
+
+<p align="center">
   <a href="https://github.com/ardude982/7Khat">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ardude982&repo=7Khat&theme=tokyonight" alt="7Khat" />
   </a>
