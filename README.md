@@ -24,12 +24,14 @@
 
 ## 🤖 My Toolkit
 
-**Claude · Gemini · Lovable · Freebuff · Netlify · GitHub**
+**Claude · Codex · Gemini · Lovable · Freebuff · Figma · Netlify · GitHub**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Lovable](https://img.shields.io/badge/Lovable-FF5C8A?style=for-the-badge&logoColor=white)
 ![Freebuff](https://img.shields.io/badge/Freebuff-111827?style=for-the-badge&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 I design products, direct AI tools across backend, integration, and features, then deploy the result live.
 ## 🚀 Selected Work
