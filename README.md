@@ -6,20 +6,6 @@
   <img src="https://img.shields.io/badge/Open_to-Junior_Web_Roles-f59e0b?style=for-the-badge" alt="Open to junior web roles" />
 </p>
 
-## `~/whoami`
-
-```python
-arvin = {
-    "name": "Arvin Rostamzadeh",
-    "based_in": "Tehran, Iran",
-    "studying": "Computer Engineering @ IAU Central Branch (first year)",
-    "core_skills": ["HTML", "CSS", "Python"],
-    "superpower": "Shipping live web products with AI-assisted workflows",
-    "currently_learning": ["JavaScript", "German"],
-    "looking_for": "Junior website design / development role — on-site or hybrid in Tehran",
-}
-```
-
 ## 🛠️ Skills & Technologies
 
 ### 💻 Programming Languages
