@@ -54,24 +54,6 @@ A daily planning app for students: **study mode with ambient music**, calendar, 
   <img src="https://raw.githubusercontent.com/ardude982/HamrahDars/main/hamrahdars.jpg" alt="Hamrahdars main page" width="700" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/ardude982/7Khat">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ardude982&repo=7Khat&theme=tokyonight" alt="7Khat" />
-  </a>
-  <a href="https://github.com/ardude982/HamrahDars">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ardude982&repo=HamrahDars&theme=tokyonight" alt="HamrahDars" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ardude982/-URL-to-QR-Code-generator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ardude982&repo=-URL-to-QR-Code-generator&theme=tokyonight" alt="QR Profile Generator" />
-  </a>
-  <a href="https://github.com/ardude982/DownloadPageforP-K">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ardude982&repo=DownloadPageforP-K&theme=tokyonight" alt="P-K Download Page" />
-  </a>
-</p>
-
 - **QR Profile Generator** — Custom-colored, logo-embedded QR codes with one-click PNG download. RTL-ready, Persian UI.
 
 <p align="center">
